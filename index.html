@@ -1,1 +1,99 @@
-<h3>V2 H3</h3> 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD Clientes</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            text-align: center;
+            margin: 0;
+        }
+
+        h1 {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+        }
+
+        .container {
+            margin-top: 30px;
+        }
+
+        form {
+            background: white;
+            display: inline-block;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 10px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #3498db;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2980b9;
+        }
+
+        .links {
+            margin-top: 20px;
+        }
+
+        a {
+            text-decoration: none;
+            margin: 10px;
+            display: inline-block;
+            color: #3498db;
+        }
+    </style>
+</head>
+<body>
+
+<h1>CRUD CLIENTES</h1>
+
+<div class="container">
+
+    <form>
+        <h3>Registrar Cliente</h3>
+
+        <label>Nombres:</label>
+        <input type="text" placeholder="Ingrese nombres">
+
+        <label>Apellidos:</label>
+        <input type="text" placeholder="Ingrese apellidos">
+
+        <label>Dirección:</label>
+        <input type="text" placeholder="Ingrese dirección">
+
+        <label>Teléfono:</label>
+        <input type="text" placeholder="Ingrese teléfono">
+
+        <button type="button">Guardar</button>
+    </form>
+
+    <div class="links">
+        <a href="mostrar.php">📋 Ver Clientes</a>
+        <a href="insertar.php">➕ Insertar</a>
+        <a href="actualizar.php">✏️ Actualizar</a>
+        <a href="eliminar.php">❌ Eliminar</a>
+    </div>
+
+</div>
+
+</body>
+</html>
