@@ -1,22 +1,22 @@
 <?php include("conexion.php"); ?>
 
-<h2>Eliminar Proveedor</h2>
+<h2>Eliminar Cliente</h2>
 
 <form method="POST">
-    ID Proveedor: <input type="number" name="id_proveedor"><br><br>
+    ID Cliente: <input type="number" name="id_cliente"><br><br>
     <input type="submit" name="eliminar" value="Eliminar">
 </form>
 
 <?php
 if (isset($_POST['eliminar'])) {
 
-    $sql = "DELETE FROM proveedor WHERE id_proveedor = :id";
+    $sql = "DELETE FROM clientes WHERE id_cliente = :id";
 
     $stmt = $conexion->prepare($sql);
     $stmt->execute([
-        ':id' => $_POST['id_proveedor']
+        ':id' => $_POST['id_cliente']
     ]);
 
-    echo "Proveedor eliminado";
+    echo "Cliente eliminado";
 }
 ?>
