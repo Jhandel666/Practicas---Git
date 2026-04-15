@@ -1,10 +1,11 @@
 <?php include("conexion.php"); ?>
 
-<h2>Actualizar Proveedor</h2>
+<h2>Actualizar Cliente</h2>
 
 <form method="POST">
-    ID: <input type="number" name="id_proveedor"><br>
-    Razón Social: <input type="text" name="razonsocial"><br>
+    ID: <input type="number" name="id_cliente"><br>
+    Nombres: <input type="text" name="nombres"><br>
+    Apellidos: <input type="text" name="apellidos"><br>
     Dirección: <input type="text" name="direccion"><br>
     Teléfono: <input type="text" name="telefono"><br><br>
     <input type="submit" name="actualizar" value="Actualizar">
@@ -12,18 +13,21 @@
 
 <?php
 if (isset($_POST['actualizar'])) {
-    $sql = "UPDATE proveedor 
-            SET razonsocial=:razonsocial, direccion=:direccion, telefono=:telefono
-            WHERE id_proveedor=:id";
+
+    $sql = "UPDATE clientes 
+            SET nombres=:nombres, apellidos=:apellidos, direccion=:direccion, telefono=:telefono
+            WHERE id_cliente=:id";
 
     $stmt = $conexion->prepare($sql);
+
     $stmt->execute([
-        ':razonsocial' => $_POST['razonsocial'],
+        ':nombres' => $_POST['nombres'],
+        ':apellidos' => $_POST['apellidos'],
         ':direccion' => $_POST['direccion'],
         ':telefono' => $_POST['telefono'],
-        ':id' => $_POST['id_proveedor']
+        ':id' => $_POST['id_cliente']
     ]);
 
-    echo "Proveedor actualizado";
+    echo "Cliente actualizado";
 }
 ?>
